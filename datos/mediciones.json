@@ -1,0 +1,12 @@
+{
+  "c": 1.75,
+  "f_min_x": 0.9999999915373909,
+  "f_min_valor": 2.0,
+  "brecha_vertical_min": 0.004856152440186001,
+  "brecha_vertical_x": 1.6180339883809522,
+  "phi": 1.618033988749895,
+  "distancia_euclidiana_min": 0.004131313418902112,
+  "distancia_x_en_f": 1.617064062004282,
+  "distancia_x_en_g": 1.619234856219213,
+  "hay_interseccion": false
+}
