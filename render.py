@@ -426,8 +426,10 @@ def fotograma(t):
         return img.convert("RGB")
     dib = ImageDraw.Draw(img)
     for i in range(320):
-        alfa = int(70 * (i / 320) ** 2)
-        dib.line((0, 1600 + i, W, 1600 + i), fill=VINO + (alfa,))
+        mezcla = 0.38 * (i / 320) ** 2
+        color = tuple(int(CARBON[k] + (VINO[k] - CARBON[k]) * mezcla)
+                      for k in range(3))
+        dib.line((0, 1600 + i, W, 1600 + i), fill=color + (255,))
     dib.rounded_rectangle(PLOT, 28, fill=(24, 22, 28, 255),
                           outline=(70, 62, 52, 255), width=3)
     cam = camara(t)
