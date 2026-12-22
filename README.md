@@ -28,6 +28,4 @@ python3 render.py --fotogramas 1,8,22,30,37,43.5   # control visual
 
 Simulado con Python (numpy/scipy/Pillow + ffmpeg). Música propia
 CC0 1.0 de Reox Lab, variante ambiente por hash MD5 del slug módulo 3
-(master en `~/musica-reoxlab/`). Publicación prevista: lunes 31 de
-mayo de 2027, 19:00 CST, en las 5 redes de Reox Lab + TikTok en
-tanda posterior. Ciencia y tecnología sin humo — @reoxlab.
+(master local). Ciencia y tecnología sin humo — @reoxlab.
